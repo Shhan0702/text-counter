@@ -3,7 +3,7 @@ import google.generativeai as genai
 from PIL import Image
 
 # 1. 찾을 문구 설정 (원하는 문구로 수정하세요)
-TARGET_TEXT = "합격"
+TARGET_TEXT = "처치"
 
 st.set_page_config(page_title="이미지 문구 카운터", page_icon="🔍")
 st.title("🔍 이미지 문구 카운터")
