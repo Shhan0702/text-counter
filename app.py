@@ -10,7 +10,7 @@ st.title("🔍 이미지 문구 카운터")
 
 # API 키 연결
 genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
-model = genai.GenerativeModel("gemini-2.5-flash")
+model = genai.GenerativeModel("gemini-2.0-flash")
 
 uploaded_file = st.file_uploader("이미지를 올려주세요", type=["png", "jpg", "jpeg", "webp"])
 
